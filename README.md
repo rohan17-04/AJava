@@ -1,7 +1,5 @@
 REPO CONTENTS
 
-Demo : contains CRUD Operations, CRUD Operations using Callable statements and QuizApp Project.
-
 ServletDemo : contains basic program to accept and show name and email for understanding servlet.
 
 StudentManagement : contains student management project.
