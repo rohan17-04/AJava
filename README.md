@@ -4,8 +4,8 @@ ServletDemo : contains basic program to accept and show name and email for under
 
 StudentManagement : contains student management project.
 
-doGetQuestions : contains tasks of doGet().
+ServletDoGetDemo : contains tasks of doGet().
 
-doPostQuestions : contains tasks of doPost().
+ServletDoPostDemo : contains tasks of doPost().
 
-TwohtmlandServlet : contains redirecting from html pages to server and implemented session tracking.
+TwoHtmlandServlet : contains redirecting from html pages to server and implemented session tracking.
